@@ -35,7 +35,7 @@
 
 ## JS-moduuli 4
 
-# Linkki kansioon: ()
+# Linkki kansioon: (https://users.metropolia.fi/~eetukump/js-4-tehtavat/module3-starters-main/)
 
 # Tehdyt tehtävät:
 
@@ -46,3 +46,5 @@
 # 4-5: 5 p
 # 4-6: 1 p
 # 4-7: 2 p
+
+## Yhteensä 16 p
