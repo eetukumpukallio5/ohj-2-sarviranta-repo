@@ -48,3 +48,14 @@
 # 4-7: 2 p
 
 ## Yhteensä 16 p
+
+## Python Flask
+
+# Linkki kansioon: (https://users.metropolia.fi/~eetukump/py-flask-tehtavat/)
+
+# Tehdyt tehtävät:
+
+# Flask1: 4 p
+# Flask2: 10 p
+
+## Yhteensä 14 p
