@@ -59,3 +59,15 @@
 # Flask2: 10 p
 
 ## Yhteensä 14 p
+
+## JS-moduuli 5
+
+# Linkki kansioon: ()
+
+# Tehdyt tehtävät:
+
+# 5-1: 2 p
+# 5-2: 3 p
+# 5-3: 7 p
+
+## Yhteensä 12 p
