@@ -62,7 +62,7 @@
 
 ## JS-moduuli 5
 
-# Linkki kansioon: ()
+# Linkki kansioon: (https://users.metropolia.fi/~eetukump/js-5-tehtavat/)
 
 # Tehdyt tehtävät:
 
